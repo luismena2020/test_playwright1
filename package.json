@@ -1,0 +1,22 @@
+{
+  "name": "qa-playwright-cucumber",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require src/**/*.ts --format json:reports/cucumber-report.json",
+    "report": "node scripts/generate-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.6.0",
+    "@cucumber/html-formatter": "^23.0.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^25.1.0",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "ts-node": "^10.9.2"
+  }
+}

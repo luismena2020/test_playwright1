@@ -1,0 +1,105 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-y-carrito-de-compras;login-exitoso-y-agregar-producto-al-carrito",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Login exitoso y agregar producto al carrito",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1027721300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "el usuario accede a la aplicación",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:6"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1605124900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "inicia sesión con credenciales válidas",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:11"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2659414699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "agrega un producto al carrito",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 860549200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "el carrito muestra 1 item",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23061600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "cierra sesión",
+            "match": {
+              "location": "src\\steps\\login.steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1690080400
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 251846400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-y-carrito-de-compras",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login y carrito de compras",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
